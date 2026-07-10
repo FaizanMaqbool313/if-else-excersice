@@ -59,6 +59,7 @@ void main() {
   print("Number of digits: $count");
 }
 */
+/*
 import 'dart:io';
 
 void main() {
@@ -67,9 +68,10 @@ void main() {
   int num = int.parse(stdin.readLineSync()!);
   
   while(num> 0){
-int digit=num%10;
-rev=rev *10+digit;
-num=num~/10;
+  int digit=num % 10;
+  rev=rev * 10 + digit;
+  num=num ~/ 10;
   }
   print('reverse num: $rev');
-}
+} 
+*/
